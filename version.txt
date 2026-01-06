@@ -1,0 +1,6 @@
+Version : 1.0.0
+
+According to Semantic Versioning Rule ->
+1 -> This is First Major Release
+0 -> This is zero feature means No features have been added
+0 -> This is Zero Bugs means No bugs fixed have been done
